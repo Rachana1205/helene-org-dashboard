@@ -10,11 +10,6 @@ python prepare_data.py      # builds data/org_tweets.parquet (needs ../output + 
 streamlit run app.py
 ```
 
-## Deploy on Streamlit Community Cloud
-1. Push this `analysis/` folder (including `data/org_tweets.parquet` and `data/meta.json`) to a GitHub repo.
-2. Go to share.streamlit.io → New app → point to `app.py`.
-   (The parquet + meta files are committed, so the cloud app doesn't need the raw tweets.)
-
 ## What's inside
 - **Timing & Landfall** — hourly volume, hours-from-landfall curve, storm phases, daily rhythm
 - **Shelter & Evacuation** — shelter/evac messaging vs total volume, evacuation-leads-shelter timing, who drives it
