@@ -1,0 +1,20 @@
+{
+  "landfall_et": "2024-09-26T23:10:00",
+  "landfall_label": "Helene landfall \u2014 Perry, FL (Cat 4), 26 Sep 2024 11:10 PM ET",
+  "n_org_tweets": 141083,
+  "n_orgs": 23828,
+  "n_people_tweets": 404136,
+  "n_people_shelter_evac": 6180,
+  "date_min": "2024-09-20T00:00:51",
+  "date_max": "2024-10-14T19:58:20",
+  "themes": [
+    "evacuation",
+    "shelter",
+    "flooding",
+    "power",
+    "roads",
+    "rescue",
+    "warning",
+    "relief"
+  ]
+}
